@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galerija – SK Events</title>
+<style>
+@font-face{font-family:Manrope;src:url(fonti/manrope-latin-wght-normal.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonti/manrope-latin-ext-wght-normal.woff2) format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+100-2BA,U+1E00-1EFF,U+20A0-20CF}
+[hidden]{display:none!important}
+
+body{margin:0;background:#080706}h1,h2,h3{text-wrap:balance}
+a{color:#f5f1e8;text-decoration:none}a:hover{color:#d9b46f}a.gold,a.gold:hover{color:#141008}a.gold:hover{background:#f0d296!important}
+:focus-visible{outline:2px solid #d9b46f;outline-offset:4px}
+.quick a{position:relative;isolation:isolate;transition:color .3s}
+.quick a>svg:not(.ln){transition:filter .35s}
+.quick a:hover,.quick a.on{color:#fff}.quick a:hover>svg:not(.ln),.quick a.on>svg:not(.ln){filter:drop-shadow(0 0 8px #ffd98a)}
+.ln{position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%);overflow:visible;fill:none;filter:drop-shadow(0 0 5px #d9b46f);pointer-events:none}.lm{display:none}
+.li{stroke:#f0d296;stroke-width:1.5;stroke-dasharray:100 102;stroke-dashoffset:101;transition:stroke-dashoffset .9s cubic-bezier(.5,0,.2,1)}
+.or{stroke:#fff3d0;stroke-width:6;stroke-linecap:round;stroke-dasharray:.1 99.9}
+.quick a:hover .li,.quick a:focus-visible .li,.quick a.on .li{stroke-dashoffset:0}
+.quick a:hover .or,.quick a:focus-visible .or,.quick a.on .or{animation:orb 4s .9s linear infinite}@keyframes orb{to{stroke-dashoffset:-100}}
+.btn{transition:transform .25s ease-out,background .25s}.btn:hover,.btn:focus-visible{transform:scale(1.06)}.btn:active{transform:scale(.98)}
+.burger{display:none!important}
+@keyframes lit{from{filter:brightness(.12)}}
+.lit{animation:lit 2.2s ease-out}
+.quick a{flex-direction:column}
+@media(max-width:1120px){.ev{grid-template-columns:repeat(2,minmax(0,1fr))!important}.lw{display:none}.lm{display:block}.quick a{flex-direction:column;gap:10px!important;font-size:14px!important;text-align:center;line-height:1.25}.menu{display:none!important}.burger{display:grid!important}.lang{margin-left:auto}}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)!important}.djp{height:auto!important;aspect-ratio:4/3}.djt{padding:32px 20px 0!important}.tbg{position:static!important;width:100%!important;height:auto!important;aspect-ratio:4/3;mask-image:none!important;-webkit-mask-image:none!important}.tsh{display:none!important}.tin{min-height:0!important;padding:32px 20px 56px!important}.foot{grid-template-columns:1fr 1fr!important}}
+@media(max-width:760px){.hero{min-height:0!important}.hbg{width:100%!important;height:62%!important;object-position:52% 0!important;mask-image:none!important;-webkit-mask-image:none!important}.hsh{background:linear-gradient(0deg,#080706 42%,#08070699 62%,#08070600 88%)!important}.hin{padding-top:340px!important;padding-bottom:48px!important}.h1l{white-space:normal!important}}
+@media(max-width:560px){.ev{grid-template-columns:minmax(0,1fr)!important}.ev article{aspect-ratio:7/6!important}.sub{font-size:13px!important}.quick a{padding:46px 20px 0!important}.mapl{font-size:26px}.hcta{display:none!important}.quick{grid-template-columns:1fr 1fr!important}.foot{grid-template-columns:1fr!important}}
+@media(max-width:860px){.split>p{margin-top:0!important}}
+.gf img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .7s;filter:sepia(.35) saturate(.7) brightness(.92)}.gf:hover img{transform:scale(1.04);filter:none}
+@media(hover:none){.gf img{filter:none}}
+@media(max-width:860px){.gg{grid-auto-flow:dense;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:190px!important}.gf{grid-column:span 1!important;grid-row:span 1!important}.gf:nth-child(1),.gf:nth-child(5){grid-column:span 2!important;grid-row:span 2!important}.gf:nth-child(4),.gf:nth-child(6){grid-row:span 2!important}}
+@media(max-width:460px){.gg{grid-auto-rows:150px!important;gap:10px!important}.gf figcaption{font-size:14px!important;padding:40px 12px 12px!important}}
+@media(prefers-reduced-motion:reduce){.sf,.rv>*,.rv>*::after,.ex,.tg{transition:none!important}.lit,.quick a .or{animation:none!important}.li,.btn{transition:none!important}}
+</style>
+</head>
+<body>
+<div style="position: relative; width: 100%; background: #080706; color: #f5f1e8; font-family: Manrope, sans-serif; font-size: 17px; line-height: 1.65">
+
+<header style="position: absolute; top: 0; left: 0; right: 0; z-index: 5; background: linear-gradient(180deg, #080706e6, #080706b3 55%, #08070600)">
+<div style="box-sizing: border-box; max-width: 1320px; margin: 0 auto; padding: 16px 20px 40px; display: flex; align-items: center; gap: 24px">
+<a href="index.html" style="flex: none"><img src="img/logo.png" alt="SK Events" style="display: block; width: 98px; height: 44px"></a>
+<nav class="menu" aria-label="Izvēlne" style="display: flex; gap: 28px; margin: 0 auto; font-size: 15px; font-weight: 500; white-space: nowrap">
+<a href="index.html" style="padding: 10px 0">Sākums</a>
+<a href="pakalpojumi.html" style="padding: 10px 0">Pakalpojumi</a>
+<a href="noma.html" style="padding: 10px 0">Noma</a>
+<a href="cenradis.html" style="padding: 10px 0">Cenrādis</a>
+<a href="par-mums.html" style="padding: 10px 0">Par mums</a>
+<a href="galerija.html" aria-current="page" style="padding: 10px 0; color: #d9b46f; border-bottom: 1px solid #d9b46f">Galerija</a>
+<a href="kontakti.html" style="padding: 10px 0">Kontakti</a>
+</nav>
+<div class="lang" style="display: flex; font-size: 15px; font-weight: 700; text-shadow: 0 0 10px #080706, 0 0 4px #080706"><span style="padding: 12px 7px; color: #f0d296">LAT</span><a href="https://skevents.lv/gallery-en.html" style="padding: 12px 7px">EN</a></div>
+<a class="gold btn hcta" href="kontakti.html" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; background: #d9b46f; border-radius: 3px; font-size: 15px; font-weight: 700; white-space: nowrap">Pieteikt pasākumu</a>
+<button class="burger" type="button" aria-label="Izvēlne" data-on-click="toggle" style="display: grid; place-items: center; width: 48px; height: 48px; padding: 0; background: none; border: 1px solid #d9b46f38; border-radius: 3px; color: #d9b46f; cursor: pointer"><svg aria-hidden="true" width="22" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M0 1h22M0 7h22M0 13h22"></path></svg></button>
+</div>
+<div data-if="open" hidden>
+<nav aria-label="Izvēlne telefonā" style="position: absolute; left: 0; right: 0; top: 80px; display: flex; flex-direction: column; padding: 12px 20px 28px; background: #080706; border-bottom: 1px solid #d9b46f38; font-family: Manrope, sans-serif; font-weight: 600; font-size: 22px">
+<a href="index.html" style="padding: 8px 0">Sākums</a><a href="pakalpojumi.html" style="padding: 8px 0">Pakalpojumi</a><a href="noma.html" style="padding: 8px 0">Noma</a><a href="cenradis.html" style="padding: 8px 0">Cenrādis</a><a href="par-mums.html" style="padding: 8px 0">Par mums</a><a href="galerija.html" style="padding: 8px 0; color: #d9b46f">Galerija</a><a href="kontakti.html" style="padding: 8px 0">Kontakti</a>
+</nav>
+</div>
+</header>
+
+<section style="box-sizing: border-box; max-width: 1320px; margin: 0 auto; padding: 170px 20px clamp(36px, 4vw, 56px)">
+<div style="margin-bottom: 14px; font-size: 15px; font-weight: 600; color: #d9b46f">Galerija</div><h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(32px, 3.9vw, 60px); line-height: 1.14"><span style="color: #d9b46f">Pasākumi,</span> kas paliek atmiņā.</h1>
+</section>
+<section class="gg" style="box-sizing: border-box; max-width: 1320px; margin: 0 auto; padding: 0 20px clamp(32px, 4vw, 56px); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: 270px; gap: 18px">
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 7; grid-row: span 2"><img src="img/majas.webp" alt="Pāris dejo svinību zālē" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 35% 40%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Pasākumi</figcaption></figure>
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 5; grid-row: span 1"><img src="img/dj-setup.webp" alt="DJ pults ar skaņu un krāsainām gaismām" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">DJ setup</figcaption></figure>
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 5; grid-row: span 1"><img src="img/lielie.webp" alt="Koncerta skatuve ar bungām un gaismām" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 45% 45%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Tehniskais nodrošinājums</figcaption></figure>
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 4; grid-row: span 2"><img src="img/video.webp" alt="Kamera uz statīva filmē pāra deju" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Foto &amp; Video</figcaption></figure>
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 8; grid-row: span 1"><img src="img/korporativi.webp" alt="Ekrāns un skaņas sistēma konferencei" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Tehniskais nodrošinājums</figcaption></figure>
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 4; grid-row: span 2"><img src="img/dj-darba.webp" alt="DJ pie pults" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">DJ darbā</figcaption></figure>
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 4; grid-row: span 2"><img src="img/kazas.webp" alt="Svinībām klāta zāle ar ziediem un gaismām" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Aizkulisēs</figcaption></figure>
+<figure class="gf" style="position: relative; overflow: hidden; margin: 0; border-radius: 6px; grid-column: span 4; grid-row: span 1"><img src="img/dj.webp" alt="DJ skats uz deju grīdu" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%"><figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 22px 18px; background: linear-gradient(0deg, #080706e6, #08070600); font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Pasākumi</figcaption></figure>
+</section>
+
+<section style="padding: clamp(72px, 9vw, 130px) 20px; text-align: center; background: radial-gradient(50% 50% at 50% 50%, #d9b46f24, #d9b46f00)">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: clamp(29px, 3.7vw, 54px); line-height: 1.16; letter-spacing: 0">Plānojat pasākumu?</h2>
+<p style="margin: 20px auto 34px; max-width: 620px; font-size: 18px; color: #c4bdb0">Pastāstiet mums savu ideju, un mēs piemeklēsim piemērotāko risinājumu.</p>
+<a class="gold btn" href="kontakti.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: #d9b46f; border-radius: 3px; font-size: 16px; font-weight: 700">Pieteikt pasākumu</a>
+
+</section>
+
+<footer style="background: radial-gradient(75% 100% at 50% 100%, #d9b46f3d, #d9b46f1a 45%, #d9b46f00 100%); font-size: 16px; font-weight: 500">
+<div class="foot" style="box-sizing: border-box; max-width: 1320px; margin: 0 auto; padding: 64px 20px 48px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px">
+<div><img src="img/logo.png" alt="SK Events" style="display: block; width: 130px; height: 58px; margin-bottom: 22px"><p style="margin: 0; max-width: 250px; color: #e9e2d4">Pasākumu tehniskais un radošais nodrošinājums.</p></div>
+<div><h3 style="margin: 0 0 12px; font-size: 17px; font-weight: 700; color: #f0d296">Ātrās saites</h3><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))"><a href="index.html" style="padding: 7px 0">Sākums</a><a href="pakalpojumi.html" style="padding: 7px 0">Pakalpojumi</a><a href="noma.html" style="padding: 7px 0">Noma</a><a href="cenradis.html" style="padding: 7px 0">Cenrādis</a><a href="par-mums.html" style="padding: 7px 0">Par mums</a><a href="galerija.html" style="padding: 7px 0">Galerija</a><a href="kontakti.html" style="padding: 7px 0">Kontakti</a></div></div>
+<div style="display: flex; flex-direction: column"><h3 style="margin: 0 0 12px; font-size: 17px; font-weight: 700; color: #f0d296">Pakalpojumi</h3><a href="pakalpojumi.html" style="padding: 7px 0">DJ pakalpojumi</a><a href="pakalpojumi.html" style="padding: 7px 0">Foto &amp; Video</a><a href="pakalpojumi.html" style="padding: 7px 0">Pasākumu tehniskais nodrošinājums</a></div>
+<div style="display: flex; flex-direction: column"><h3 style="margin: 0 0 12px; font-size: 17px; font-weight: 700; color: #f0d296">Kontakti</h3><a href="mailto:info@skevents.eu" style="padding: 7px 0">info@skevents.eu</a><a href="tel:+37126252236" style="padding: 7px 0">26252236</a><a href="tel:+37123118454" style="padding: 7px 0">23118454</a><span style="padding: 7px 0; color: #e9e2d4">Nītaures iela 8–9, Augšlīgatne</span></div>
+</div>
+<div style="box-sizing: border-box; max-width: 1320px; margin: 0 auto; padding: 22px 20px; border-top: 1px solid #d9b46f38; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; color: #e9e2d4"><span>© 2026 SK Events. Visas tiesības aizsargātas.</span><a href="https://skevents.lv/privacy.html">Privātuma politika</a></div>
+</footer>
+</div>
+<script>
+class DCLogic{setState(o){Object.assign(this.state,o);R()}}
+
+class Component extends DCLogic {
+  state = { open: false };
+  renderVals() {
+    return { open: this.state.open, toggle: () => this.setState({ open: !this.state.open }) };
+  }
+}
+
+const I=new Component(),G=p=>p.split('.').reduce((o,k)=>o?.[k],I.renderVals()),$=s=>document.querySelectorAll(s);
+function R(){$('[data-cls]').forEach(e=>e.className=G(e.dataset.cls)||'');$('[data-txt]').forEach(e=>e.textContent=G(e.dataset.txt));$('[data-if]').forEach(e=>e.hidden=!G(e.dataset.if));$('[data-val]').forEach(e=>e.value=G(e.dataset.val))}
+$('*').forEach(e=>[...e.attributes].forEach(a=>{if(a.name.startsWith('data-on-'))e.addEventListener(a.name.slice(8),v=>G(a.value)?.(v))}));R();
+</script>
+</body>
+</html>
